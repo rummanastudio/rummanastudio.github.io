@@ -774,3 +774,26 @@ if (menuToggle && mainNav) {
     });
   });
 }
+
+/* DAWERA - Sound Button */
+const daweraVideo = document.getElementById("daweraVideo");
+const daweraSoundBtn = document.getElementById("daweraSoundBtn");
+const daweraSoundIcon = document.getElementById("daweraSoundIcon");
+
+if (daweraVideo && daweraSoundBtn && daweraSoundIcon) {
+  daweraSoundBtn.addEventListener("click", () => {
+    daweraVideo.muted = !daweraVideo.muted;
+
+    const soundOn = !daweraVideo.muted;
+
+    daweraSoundIcon.textContent = soundOn ? "🔊" : "🔇";
+    daweraSoundBtn.setAttribute(
+      "aria-label",
+      soundOn ? "Mute sound" : "Turn sound on"
+    );
+
+    if (soundOn) {
+      daweraVideo.play().catch(() => {});
+    }
+  });
+}
