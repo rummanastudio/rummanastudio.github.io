@@ -17,14 +17,17 @@
 
 <body>
     <header class="nav"><a class="brand" href="#home">RUMMANA<span>®</span><small>STUDIO</small></a>
-        
+ <nav id="mainNav">
+    <a href="#work" data-i18n="navWork">BRANDS</a>
 
-<nav id="mainNav">
-  <a href="#work" data-i18n="navWork">WORK</a>
-  <a href="#services" data-i18n="navServices">SERVICES</a>
-  <a href="#contact" data-i18n="navContact">CONTACT</a>
+    <a href="#ai-motion" data-i18n="navAI">AI STUDIO</a>
+
+    <a href="#services" data-i18n="navServices">SERVICES</a>
+
+    <a href="#ai-films" data-i18n="navFilms">FILMS &amp; VISUALS</a>
+
+    <a href="#contact" data-i18n="navContact">LET'S TALK</a>
 </nav>
-
 <button
   id="menuToggle"
   type="button"
@@ -36,7 +39,7 @@
   <span></span>
 </button>
 
-<button id="lang" aria-label="Switch language">عربي ↗</button>
+<button id="lang" type="button" aria-label="Switch language"><span id="langLabel">عربي</span> <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></button>
 </header>
 
     <main id="home">
@@ -44,34 +47,20 @@
             <div class="eyebrow"><span class="live-dot"></span><span data-i18n="heroEyebrow">INDEPENDENT CREATIVE &
                     DIGITAL STUDIO</span><span class="hero-index">EST. 2026 / SAUDI ARABIA</span></div>
             <h1><span data-i18n="heroLine1">Ideas made</span><br><em data-i18n="heroLine2">visible.</em><span
-                    class="asterisk">✳</span></h1>
+                    class="asterisk"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2V22M2 12H22M5 5L19 19M5 19L19 5"/></svg></span></h1>
             <div class="hero-bottom">
                 <p data-i18n="heroDesc">We build distinct identities, thoughtful websites, and smart digital experiences
                     — from first idea to final detail.</p><a class="round-link" href="#work"
-                    aria-label="Explore selected work">↘</a>
+                    aria-label="Explore selected work"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5L19 19M9 19H19V9"/></svg></a>
             </div>
             
         </section>
-        <section id="work" class="work section-pad">
-            <div class="section-top reveal"><span class="section-num">01 / <span data-i18n="selected">SELECTED
-                        WORK</span></span><span class="smallnote" data-i18n="workNote">A FEW THINGS WE'VE MADE</span>
-            </div>
+   <section id="work" class="work section-pad">
 
-<h2 class="giant brand-heading reveal"
-    data-i18n="workTitle">
-    BRAND IDENTITY<br>& DESIGN<span class="period">.</span>
-</h2>
-
-<div class="work-controls">
-    <span class="work-counter" id="workCounter">01 / 04</span>
-
-    <div class="work-arrows">
-        <button type="button" id="workPrev" aria-label="Previous project">←</button>
-        <button type="button" id="workNext" aria-label="Next project">→</button>
-    </div>
-</div>
-
-
+    <h2 class="giant brand-heading reveal"
+        data-i18n="workTitle">
+        BRAND IDENTITY &amp; DESIGN<span class="period">.</span>
+    </h2>
 <div class="work-grid" id="workSlider" tabindex="0" aria-label="Selected projects">
 
     <!-- MEMORA -->
@@ -88,7 +77,6 @@
                     Brand identity & packaging concept
                 </p>
             </div>
-            <span class="arrow">↗</span>
         </div>
     </article>
 
@@ -106,25 +94,6 @@
                     Brand identity & applications
                 </p>
             </div>
-            <span class="arrow">↗</span>
-        </div>
-    </article>
-
-    <!-- EID CELEBRATION -->
-    <article class="work-card reveal">
-        <div class="image-wrap">
-            <img src="assets/eid.jpg"
-                 alt="Eid event welcome sign"
-                 loading="lazy">
-        </div>
-        <div class="work-caption">
-            <div>
-                <h3 data-i18n="eidTitle">EID CELEBRATION</h3>
-                <p data-i18n="eidType">
-                    Event design & print
-                </p>
-            </div>
-            <span class="arrow">↗</span>
         </div>
     </article>
 
@@ -163,7 +132,7 @@
         <div class="bl-slot bl-slot-type" data-bl-target="2"><span>03 &nbsp; TYPOGRAPHY</span><strong>Memora</strong><small>Little things, lovely memories</small></div>
         <div class="bl-slot bl-slot-images" data-bl-target="3"><span>04 &nbsp; IMAGE LIBRARY</span><div><img src="assets/memora.png" alt="MEMORA identity"><img src="assets/memora-before.jpg" alt="Original MEMORA photograph"><img src="assets/memora-after.JPG" alt="MEMORA editorial image"></div></div>
         <div class="bl-slot bl-slot-direction" data-bl-target="4"><span>05 &nbsp; DIRECTION</span><small>SOFT LIGHT / EDITORIAL / INTIMATE</small><div class="bl-bars"><i></i><i></i><i></i></div></div>
-        <div class="bl-slot bl-slot-film" data-bl-target="5"><span>06 &nbsp; MOTION</span><div class="bl-play">▶</div><small>BRAND STORY</small></div>
+        <div class="bl-slot bl-slot-film" data-bl-target="5"><span>06 &nbsp; MOTION</span><div class="bl-play"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4L20 12L8 20Z"/></svg></div><small>BRAND STORY</small></div>
         <div class="bl-slot bl-slot-final" data-bl-target="6"><span>07 &nbsp; FINAL VISUAL</span><img src="assets/memora-after.JPG" alt="Final MEMORA visual"></div>
       </div>
     </div>
@@ -173,9 +142,9 @@
       <div class="bl-code-body" id="blCodeBody" aria-live="off"></div>
       <div class="bl-code-bottom"><span><i class="bl-status-dot"></i> CREATIVE DIRECTION</span><span id="blStepCount">01 / 07</span></div>
     </div>
-    <div class="bl-canvas-bottom"><span>IDENTITY → VISUAL LANGUAGE → EXPERIENCE</span><div><button id="blReplay" type="button" aria-label="Replay creative process">↻ REPLAY</button><button id="blPause" type="button" aria-label="Pause animation">Ⅱ PAUSE</button></div></div>
+    <div class="bl-canvas-bottom"><span>IDENTITY <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12H21M15 6L21 12L15 18"/></svg> VISUAL LANGUAGE <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12H21M15 6L21 12L15 18"/></svg> EXPERIENCE</span><div><button id="blReplay" type="button" aria-label="Replay creative process"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 8A8 8 0 1 0 20 16M20 2V8H14"/></svg> <span data-i18n="processReplay">REPLAY</span></button><button id="blPause" type="button" aria-label="Pause animation"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5V19M15 5V19"/></svg> <span data-i18n="processPause">PAUSE</span></button></div></div>
   </div>
-  <div class="bl-footer"><span data-i18n="engineFootnote">Not just generated. Designed with intention.</span><a href="#ai-films" data-i18n="engineFilm">VIEW FINAL FILM ↗</a></div>
+  <div class="bl-footer"><span data-i18n="engineFootnote">Not just generated. Designed with intention.</span><a href="#ai-films" ><span data-i18n="engineFilm">VIEW FINAL FILM</span> <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></a></div>
 </div>
 
     
@@ -184,8 +153,8 @@
 
     <div class="ai-gallery-top">
         <div>
-            <span class="ai-gallery-eyebrow">AI PRODUCT PHOTOGRAPHY</span>
-<h3 class="ai-gallery-title">
+            <span class="ai-gallery-eyebrow" data-i18n="compareEyebrow">AI PRODUCT PHOTOGRAPHY</span>
+<h3 class="ai-gallery-title" data-i18n="compareTitle">
     BEFORE <span>/ AFTER</span>
 </h3>        </div>
 
@@ -193,13 +162,21 @@
             <button type="button" class="ai-gallery-tab active" data-project="memora">
                 MEMORA
             </button>
+           
             <button type="button" class="ai-gallery-tab" data-project="dawera">
-                DAWERA
+    DAWERA
+</button>
+
+<button type="button" class="ai-gallery-tab" data-project="miima">
+    MIIMA BAKERY
+</button>
+<button type="button" class="ai-gallery-tab" data-project="alnadia">
+                AL NADIA DATES
             </button>
         </div>
     </div>
 
-    <div class="compare reveal" id="studioCompare"
+    <div class="compare reveal" id="studioCompare" data-project="memora"
          style="--compare-position: 50%">
 
         <img class="compare-after"
@@ -213,11 +190,11 @@
                  alt="Original MEMORA photograph">
         </div>
 
-        <span class="compare-label compare-label-before">BEFORE</span>
-        <span class="compare-label compare-label-after">AFTER</span>
+        <span class="compare-label compare-label-before" data-i18n="compareBefore">BEFORE</span>
+        <span class="compare-label compare-label-after" data-i18n="compareAfter">AFTER</span>
 
         <div class="compare-divider">
-            <span class="compare-handle">↔</span>
+            <span class="compare-handle"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12H21M8 7L3 12L8 17M16 7L21 12L16 17"/></svg></span>
         </div>
 
         <input class="compare-range"
@@ -236,77 +213,6 @@
     </div>
 
 </div>
-
-
-    <!-- VIDEO GALLERY -->
-    <div class="ai-project-head ai-video-head reveal" id="ai-films">
-        <span>02 / AI FILMS & MOTION</span>
-        <span>SELECTED VIDEOS</span>
-    </div>
-
-    
-<div class="motion-grid">
-
-    <!-- MEMORA AI FILM -->
-    <article class="motion-card reveal">
-        <div class="motion-media">
-            <video
-                src="assets/memora-ai-film.mp4"
-                autoplay
-                playsinline
-                muted
-                loop
-                preload="metadata"
-                aria-label="MEMORA AI product film">
-            </video>
-        </div>
-
-        <div class="motion-caption">
-            <h3>MEMORA — AI FILM</h3>
-            <p data-i18n="aiFilmDesc">
-                AI product storytelling
-            </p>
-        </div>
-    </article>
-
-    <!-- MEMORA BRAND MOTION -->
-    <article class="motion-card reveal">
-        <div class="motion-media">
-
-
-
-<div class="dawera-video-wrap">
-  <video
-    id="daweraVideo"
-    src="assets/dawera-motion.mp4"
-    autoplay
-    playsinline
-    muted
-    loop
-    preload="metadata"
-    aria-label="DAWERA cinematic product commercial">
-  </video>
-
-  <button
-    class="dawera-sound-btn"
-    id="daweraSoundBtn"
-    type="button"
-    aria-label="Turn sound on"
-    aria-pressed="false">
-    <span id="daweraSoundIcon">♪</span>
-  </button>
-</div>
-</div>
-
-<div class="motion-caption">
-  <h3>DAWERA — AI COMMERCIAL</h3>
-  <p>AI Product Film · Art Direction</p>
-</div>
-
-    </article>
-
-</div>
-
 
 </section>
 
@@ -327,7 +233,7 @@
           <i></i><i></i><i></i>
         </div>
         <span>smartatscv.com</span>
-        <span class="web-browser-icon">↗</span>
+        <span class="web-browser-icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></span>
       </div>
       <div class="web-screen">
 
@@ -384,7 +290,7 @@
          href="https://smartatscv.com"
          target="_blank"
          rel="noopener noreferrer">
-        <span data-i18n="webVisit">LIVE PROJECT</span> ↗
+        <span data-i18n="webVisit">LIVE PROJECT</span> <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg>
       </a>
     </div>
   </div>
@@ -434,7 +340,7 @@
          href="https://wa.me/966536370082?text=Hello%20RUMMANA%20STUDIO%2C%20I%20would%20like%20a%20quote%20for%20the%20ESSENTIAL%20package."
          target="_blank" rel="noopener noreferrer">
         <span data-i18n="packageQuote">REQUEST A QUOTE</span>
-        <span aria-hidden="true">↗</span>
+        <span aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></span>
       </a>
     </div>
   </article>
@@ -459,7 +365,7 @@
          href="https://wa.me/966536370082?text=Hello%20RUMMANA%20STUDIO%2C%20I%20would%20like%20a%20quote%20for%20the%20SIGNATURE%20package."
          target="_blank" rel="noopener noreferrer">
         <span data-i18n="packageQuote">REQUEST A QUOTE</span>
-        <span aria-hidden="true">↗</span>
+        <span aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></span>
       </a>
     </div>
   </article>
@@ -484,7 +390,7 @@
          href="https://wa.me/966536370082?text=Hello%20RUMMANA%20STUDIO%2C%20I%20would%20like%20a%20quote%20for%20the%20COMPLETE%20package."
          target="_blank" rel="noopener noreferrer">
         <span data-i18n="packageQuote">REQUEST A QUOTE</span>
-        <span aria-hidden="true">↗</span>
+        <span aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></span>
       </a>
     </div>
   </article>
@@ -495,7 +401,92 @@
 
 
 
+<!-- CREATIVE LAB / COVERFLOW -->
+<section class="creative-showcase" id="ai-films">
 
+    <div class="showcase-heading">
+        <span data-i18n="showcaseEyebrow">RUMMANA / SELECTED VISUALS</span>
+        <h2 data-i18n="showcaseTitle">CREATIVE LAB<span>.</span></h2>
+    </div>
+
+    <div class="coverflow" id="creativeCoverflow">
+      <button class="coverflow-card" type="button"
+        data-title="AL NADIA — Product Details" aria-label="AL NADIA — Product Details">
+    <img src="assets/alnadia-detail.jpg"
+         alt="AL NADIA Dates — Product Details"
+         loading="lazy">
+</button>
+      <button class="coverflow-card" type="button"
+        data-title="MIIMA BAKERY — Cinematic Commercial" aria-label="MIIMA BAKERY — Cinematic Commercial">
+
+    <video src="assets/miima-ai-commercial.mp4"
+           muted
+           loop
+           playsinline
+           preload="metadata">
+    </video>
+
+</button>
+
+        <button class="coverflow-card" type="button"
+                data-title="MEMORA — Photography" aria-label="MEMORA — Photography">
+            <img src="assets/memora-after.JPG"
+                 alt="MEMORA Photography">
+        </button>
+
+        <button class="coverflow-card" type="button"
+                data-title="DAWERA — Photography" aria-label="DAWERA — Photography">
+            <img src="assets/dawera-after.jpg"
+                 alt="DAWERA Photography">
+        </button>
+
+        <button class="coverflow-card" type="button"
+                data-title="MIIMA BAKERY — Photography" aria-label="MIIMA BAKERY — Photography">
+            <img src="assets/miima-after.png"
+                 alt="MIIMA BAKERY Photography">
+        </button>
+
+        <button class="coverflow-card" type="button"
+                data-title="MEMORA — AI Film" aria-label="MEMORA — AI Film">
+            <video src="assets/memora-ai-film.mp4"
+                   muted loop playsinline
+                   preload="metadata"></video>
+        </button>
+<button class="coverflow-card" type="button"
+        data-title="AL NADIA — Lifestyle Photography" aria-label="AL NADIA — Lifestyle Photography">
+    <img src="assets/alnadia-lifestyle.jpg"
+         alt="AL NADIA Dates — Saudi Hospitality"
+         loading="lazy">
+</button>
+        <button class="coverflow-card" type="button"
+                data-title="DAWERA — AI Commercial" aria-label="DAWERA — AI Commercial">
+            <video src="assets/dawera-motion.mp4"
+                   muted loop playsinline
+                   preload="metadata"></video>
+        </button>
+
+    </div>
+<div class="coverflow-controls">
+
+    <button type="button" id="coverflowPrev"
+            aria-label="Previous">
+        <svg viewBox="0 0 60 24" aria-hidden="true">
+            <path d="M57 12H3L13 3M3 12L13 21"/>
+        </svg>
+    </button>
+
+    <span id="coverflowTitle">MIIMA BAKERY</span>
+
+    <button type="button" id="coverflowNext"
+            aria-label="Next">
+        <svg viewBox="0 0 60 24" aria-hidden="true">
+            <path d="M3 12H57L47 3M57 12L47 21"/>
+        </svg>
+    </button>
+
+</div>
+
+</section>
        
  
 <!-- 05 / CONTACT -->
@@ -596,14 +587,14 @@
 
         <button type="button" id="contactWhatsapp" class="contact-whatsapp">
           <span data-i18n="contactWhatsappLabel">MESSAGE ON WHATSAPP</span>
-          <span>↗</span>
+          <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg></span>
         </button>
 
         <a class="contact-instagram"
            href="https://www.instagram.com/rummana.studio/"
            target="_blank"
            rel="noopener noreferrer">
-          <span data-i18n="contactInstagram">INSTAGRAM</span> ↗
+          <span data-i18n="contactInstagram">INSTAGRAM</span> <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19L19 5M9 5H19V15"/></svg>
         </a>
 
       </div>
@@ -615,7 +606,7 @@
   <footer class="contact-footer">
     <span>RUMMANA STUDIO © 2026</span>
     <span data-i18n="contactLocation">JEDDAH, SAUDI ARABIA</span>
-    <a href="#home" data-i18n="contactBackTop">BACK TO TOP ↑</a>
+    <a href="#home" ><span data-i18n="contactBackTop">BACK TO TOP</span> <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a>
   </footer>
 
 </section>

@@ -1,6 +1,12 @@
 
 const translations = {
     en: {
+        compareEyebrow: "AI PRODUCT PHOTOGRAPHY",
+        compareTitle: 'BEFORE <span>/ AFTER</span>',
+        compareBefore: "BEFORE", compareAfter: "AFTER",
+        showcaseEyebrow: "RUMMANA / SELECTED VISUALS",
+        showcaseTitle: 'CREATIVE LAB<span>.</span>',
+        processReplay: "REPLAY", processPause: "PAUSE",
         
 essentialShort: "A thoughtful foundation for your brand.",
 signatureShort: "Brand identity meets creative content and digital presence.",
@@ -27,7 +33,7 @@ pkgLaunch: "Launch Materials",
         engineIntro: 'Every visual starts with a creative decision. Explore the thinking behind MEMORA.',
         engineFootnote: 'Not just generated. Designed with intention.',
         engineReveal: 'REVEAL THE PROCESS',
-        engineFilm: 'VIEW FINAL FILM ↗',
+        engineFilm: 'VIEW FINAL FILM',
 stackTitle: 'WHAT WE<br>CREATE<span class="period">.</span>',
 stackIntro: 'From distinctive brands to digital experiences and intelligent creative solutions.',
 stackService1: 'Brand Identity<br>& Design',
@@ -37,10 +43,11 @@ stackDesc2: 'Responsive websites, digital platforms and interactive experiences.
 stackService3: 'AI & Smart<br>Solutions',
 stackDesc3: 'AI visuals, creative motion, workflow automation and smart tools.',
 
-        navWork: 'WORK',
-        navServices: 'SERVICES',
-        navPackages: 'PACKAGES',
-        navContact: 'CONTACT',
+       navWork: "BRANDS",
+navAI: "AI STUDIO",
+navServices: "SERVICES",
+navFilms: "FILMS & VISUALS",
+navContact: "LET'S TALK",
 
         heroEyebrow: 'INDEPENDENT CREATIVE & DIGITAL STUDIO',
         heroLine1: 'Ideas made',
@@ -50,7 +57,7 @@ stackDesc3: 'AI visuals, creative motion, workflow automation and smart tools.',
 
         selected: 'SELECTED WORK',
         workNote: "A FEW THINGS WE'VE MADE",
-        workTitle: 'BRAND IDENTITY<br>& DESIGN<span class="period">.</span>',
+        workTitle: 'BRAND IDENTITY &amp; DESIGN<span class="period">.</span>',
 
         memoraType: 'Brand identity & packaging concept',
         daweraType: 'Brand identity & applications',
@@ -125,11 +132,17 @@ contactOther: "OTHER",
 contactWhatsappLabel: "MESSAGE ON WHATSAPP",
 contactInstagram: "INSTAGRAM",
 contactLocation: "JEDDAH, SAUDI ARABIA",
-contactBackTop: "BACK TO TOP ↑"
+contactBackTop: "BACK TO TOP"
 
     },
 
     ar: {
+        compareEyebrow: "تصوير المنتجات بالذكاء الاصطناعي",
+        compareTitle: 'قبل <span>/ بعد</span>',
+        compareBefore: "قبل", compareAfter: "بعد",
+        showcaseEyebrow: "رمانا / مرئيات مختارة",
+        showcaseTitle: 'المختبر الإبداعي<span>.</span>',
+        processReplay: "إعادة", processPause: "إيقاف",
 
 essentialShort: "أساس بصري مدروس لانطلاقة علامتك التجارية.",
 signatureShort: "هوية بصرية تجمع بين التصميم والمحتوى الإبداعي والحضور الرقمي.",
@@ -156,7 +169,7 @@ pkgLaunch: "مواد الإطلاق",
         engineIntro: 'كل صورة وراءها قرارات إبداعية. اكتشفي كيف صممنا التوجه البصري لميمورا.',
         engineFootnote: 'ليست مجرد صورة مولّدة، بل رؤية إبداعية مدروسة.',
         engineReveal: 'اكتشفي الفكرة',
-        engineFilm: 'شاهدي الفيديو ↗',
+        engineFilm: 'شاهد الفيلم',
 stackTitle: 'ماذا<br>نصنع<span class="period">.</span>',
 stackIntro: 'من الهويات البصرية المميزة إلى التجارب الرقمية والحلول الإبداعية الذكية.',
 stackService1: 'الهوية البصرية<br>والتصميم',
@@ -166,11 +179,11 @@ stackDesc2: 'مواقع متجاوبة، منصات رقمية وتجارب تف
 stackService3: 'الذكاء الاصطناعي<br>والحلول الذكية',
 stackDesc3: 'صور إبداعية، موشن، أتمتة المهام وأدوات رقمية ذكية.',
 
-        navWork: 'الأعمال',
-        navServices: 'الخدمات',
-        navPackages: 'البكجات',
-        navContact: 'تواصل',
-
+        navWork: "الهويات البصرية",
+navAI: "استوديو الذكاء الاصطناعي",
+navServices: "الخدمات",
+navFilms: "الأفلام والمرئيات",
+navContact: "تواصل معنا",
         heroEyebrow: 'استوديو مستقل للتصميم والتقنية',
         heroLine1: 'أفكار تتحول',
         heroLine2: 'لواقع.',
@@ -179,7 +192,7 @@ stackDesc3: 'صور إبداعية، موشن، أتمتة المهام وأدو
 
         selected: 'أعمال مختارة',
         workNote: 'من أعمال الاستوديو',
-        workTitle: 'الهوية البصرية<br>والتصميم<span class="period">.</span>',
+        workTitle: 'الهوية البصرية والتصميم<span class="period">.</span>',
 
         memoraType: 'هوية بصرية وتصور للتغليف',
         daweraType: 'هوية بصرية وتطبيقاتها',
@@ -254,7 +267,7 @@ contactOther: "خدمات أخرى",
 contactWhatsappLabel: "تواصل عبر واتساب",
 contactInstagram: "إنستقرام",
 contactLocation: "جدة، المملكة العربية السعودية",
-contactBackTop: "العودة للأعلى ↑"
+contactBackTop: "العودة للأعلى"
 
     }
 };
@@ -278,8 +291,8 @@ function renderLanguage() {
     });
 
     if (langButton) {
-        langButton.textContent =
-            lang === 'en' ? 'عربي ↗' : 'English ↗';
+        document.getElementById('langLabel').textContent = lang === 'en' ? 'عربي' : 'English';
+        langButton.setAttribute('aria-label', lang === 'en' ? 'Switch to Arabic' : 'التبديل إلى الإنجليزية');
     }
 
     document.querySelectorAll('.wa').forEach(a => {
@@ -295,8 +308,10 @@ function renderLanguage() {
 
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
-            updateStudioLanguage();
     });
+    updateStudioLanguage();
+    document.getElementById("clientName").placeholder = lang === "ar" ? "اسمك" : "Your name";
+    window.dispatchEvent(new Event("rummana:language"));
 }
 
 if (langButton) {
@@ -306,7 +321,6 @@ if (langButton) {
     });
 }
 
-renderLanguage();
 
 /* SCROLL REVEAL ANIMATIONS */
 
@@ -331,106 +345,6 @@ if ('IntersectionObserver' in window) {
         el.classList.add('visible');
     });
 }
-
-/* RUMMANA V3 — Selected Work Carousel */
-
-const workSlider = document.getElementById('workSlider');
-const workPrev = document.getElementById('workPrev');
-const workNext = document.getElementById('workNext');
-const workCounter = document.getElementById('workCounter');
-
-if (workSlider && workPrev && workNext && workCounter) {
-    const cards = [...workSlider.querySelectorAll('.work-card')];
-
-    function currentWorkIndex() {
-        const center = workSlider.scrollLeft + workSlider.clientWidth / 2;
-
-        let nearest = 0;
-        let minDistance = Infinity;
-
-        cards.forEach((card, index) => {
-            const cardCenter = card.offsetLeft - workSlider.offsetLeft
-                + card.offsetWidth / 2;
-            const distance = Math.abs(center - cardCenter);
-
-            if (distance < minDistance) {
-                minDistance = distance;
-                nearest = index;
-            }
-        });
-
-        return nearest;
-    }
-
-    function updateWorkControls() {
-        const index = currentWorkIndex();
-
-        workCounter.textContent =
-            String(index + 1).padStart(2, '0') +
-            ' / ' +
-            String(cards.length).padStart(2, '0');
-
-        workPrev.disabled = index === 0;
-        workNext.disabled = index === cards.length - 1;
-    }
-
-    function goToWork(index) {
-        const target = cards[Math.max(0, Math.min(index, cards.length - 1))];
-        if (!target) return;
-
-        const left = target.offsetLeft - workSlider.offsetLeft
-            - (workSlider.clientWidth - target.offsetWidth) / 2;
-
-        workSlider.scrollTo({
-            left,
-            behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
-                ? 'instant'
-                : 'smooth'
-        });
-    }
-
-    workPrev.addEventListener('click', () => {
-        goToWork(currentWorkIndex() - 1);
-    });
-
-    workNext.addEventListener('click', () => {
-        goToWork(currentWorkIndex() + 1);
-    });
-
-    let isDragging = false;
-    let startX = 0;
-    let startScroll = 0;
-
-    workSlider.addEventListener('pointerdown', e => {
-        if (e.pointerType !== 'mouse' || e.button !== 0) return;
-
-        isDragging = true;
-        startX = e.clientX;
-        startScroll = workSlider.scrollLeft;
-        workSlider.classList.add('dragging');
-    });
-
-    window.addEventListener('pointermove', e => {
-        if (!isDragging) return;
-        workSlider.scrollLeft = startScroll - (e.clientX - startX);
-    });
-
-    window.addEventListener('pointerup', () => {
-        if (!isDragging) return;
-        isDragging = false;
-        workSlider.classList.remove('dragging');
-        updateWorkControls();
-    });
-
-    workSlider.addEventListener('scroll', updateWorkControls, {
-        passive: true
-    });
-
-    window.addEventListener('resize', updateWorkControls);
-
-    updateWorkControls();
-}
-
 
 /* BEFORE / AFTER — ALL PROJECTS */
 
@@ -457,22 +371,41 @@ const studioProjects = {
         en: "From original product photography to an editorial brand image.",
         ar: "من صورة منتج عادية إلى صورة إعلانية بأسلوب تحريري."
     },
+
+    miima: {
+        before: "assets/miima-before.PNG",
+        after: "assets/miima-after.png",
+        name: "MIIMA BAKERY",
+        en: "From an authentic homemade cake snapshot to a refined commercial food image.",
+        ar: "من صورة منزلية بسيطة لقطعة كيك إلى صورة تجارية دافئة واحترافية."
+    },
+
     dawera: {
         before: "assets/dawera-before.jpg",
         after: "assets/dawera-after.jpg",
         name: "DAWERA",
         en: "From an everyday donut photo to a bold advertising visual.",
         ar: "من صورة دونات عادية إلى مشهد إعلاني جريء."
+    },
+
+    alnadia: {
+        before: "assets/alnadia-before.jpg",
+        after: "assets/alnadia-after.jpg",
+        name: "AL NADIA DATES",
+        en: "From an original product photograph to a refined commercial visual inspired by Saudi hospitality.",
+        ar: "من صورة المنتج الأصلية إلى مشهد إعلاني راقٍ مستوحى من الضيافة السعودية."
     }
 };
-
 document.querySelectorAll(".ai-gallery-tab").forEach(tab => {
     tab.addEventListener("click", () => {
         const project = studioProjects[tab.dataset.project];
         if (!project) return;
+        document.getElementById("studioCompare").dataset.project = tab.dataset.project;
 
         document.getElementById("studioBefore").src = project.before;
         document.getElementById("studioAfter").src = project.after;
+        document.getElementById("studioBefore").alt = project.name + " — original photograph";
+        document.getElementById("studioAfter").alt = project.name + " — AI commercial photograph";
         document.getElementById("studioProjectName").textContent = project.name;
 
         const lang = document.documentElement.lang === "ar" ? "ar" : "en";
@@ -480,6 +413,7 @@ document.querySelectorAll(".ai-gallery-tab").forEach(tab => {
 
         document.querySelectorAll(".ai-gallery-tab").forEach(btn => {
             btn.classList.toggle("active", btn === tab);
+            btn.setAttribute('aria-pressed', String(btn === tab));
         });
 
         const compare = document.getElementById("studioCompare");
@@ -499,61 +433,6 @@ function updateStudioLanguage() {
 
     const lang = document.documentElement.lang === "ar" ? "ar" : "en";
     description.textContent = project[lang];
-}
-
-/* MOTION LAB — VIDEO INTERACTIONS */
-
-document.querySelectorAll('.motion-media').forEach(media => {
-    const video = media.querySelector('video');
-    const button = media.querySelector('.motion-play');
-
-    if (!video || !button) return;
-
-    // Silent preview on desktop hover
-    media.addEventListener('mouseenter', () => {
-        if (video.controls) return;
-        video.muted = true;
-        video.play().catch(() => {});
-    });
-
-    media.addEventListener('mouseleave', () => {
-        if (video.controls) return;
-        video.pause();
-        video.currentTime = 0;
-    });
-
-    // Click to watch with sound and controls
-    button.addEventListener('click', () => {
-        video.controls = true;
-        video.muted = false;
-        video.loop = false;
-        video.play().catch(() => {});
-        button.hidden = true;
-    });
-});
-
-/* SMART ATS CV — INTERACTIVE PREVIEW */
-
-const webScreen = document.querySelector('.web-screen');
-const webPreviewImage = webScreen?.querySelector('img');
-
-if (webScreen && webPreviewImage) {
-    function moveWebPreview() {
-        const distance = Math.max(
-            0,
-            webPreviewImage.scrollHeight - webScreen.clientHeight
-        );
-
-        webPreviewImage.style.transform =
-            `translateY(-${distance}px)`;
-    }
-
-    function resetWebPreview() {
-        webPreviewImage.style.transform = 'translateY(0)';
-    }
-
-    webScreen.addEventListener('mouseenter', moveWebPreview);
-    webScreen.addEventListener('mouseleave', resetWebPreview);
 }
 
 /* RUMMANA — BRAND LIBRARY / CREATIVE PROCESS */
@@ -647,7 +526,7 @@ function render() {
   }
 
   function updateButton() {
-    pauseButton.textContent = paused ? '▶ PLAY' : 'Ⅱ PAUSE';
+    pauseButton.innerHTML = paused ? `<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4L20 12L8 20Z"/></svg> ${lang === 'ar' ? 'تشغيل' : 'PLAY'}` : `<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5V19M15 5V19"/></svg> ${lang === 'ar' ? 'إيقاف' : 'PAUSE'}`;
     pauseButton.setAttribute(
       'aria-label',
       paused ? 'Play animation' : 'Pause animation'
@@ -687,6 +566,7 @@ function render() {
 
   document.addEventListener('visibilitychange', schedule);
 
+  window.addEventListener("rummana:language", updateButton);
   updateButton();
   render();
   schedule();
@@ -775,25 +655,248 @@ if (menuToggle && mainNav) {
   });
 }
 
-/* DAWERA - Sound Button */
-const daweraVideo = document.getElementById("daweraVideo");
-const daweraSoundBtn = document.getElementById("daweraSoundBtn");
-const daweraSoundIcon = document.getElementById("daweraSoundIcon");
+// RUMMANA — Creative Coverflow / Live Drag
 
-if (daweraVideo && daweraSoundBtn && daweraSoundIcon) {
-  daweraSoundBtn.addEventListener("click", () => {
-    daweraVideo.muted = !daweraVideo.muted;
+(() => {
+    const gallery = document.getElementById("creativeCoverflow");
+    if (!gallery) return;
 
-    const soundOn = !daweraVideo.muted;
+    const cards = [...gallery.querySelectorAll(".coverflow-card")];
+    const title = document.getElementById("coverflowTitle");
+    if (!cards.length || !title) return;
+    let galleryVisible = false;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    daweraSoundIcon.textContent = soundOn ? "🔊" : "🔇";
-    daweraSoundBtn.setAttribute(
-      "aria-label",
-      soundOn ? "Mute sound" : "Turn sound on"
-    );
+    let active = 1;
+    let startX = 0;
+    let startY = 0;
+    let dragX = 0;
+    let dragging = false;
+    let moved = false;
+    let pointerId = null;
 
-    if (soundOn) {
-      daweraVideo.play().catch(() => {});
+    function spacing() {
+        return window.innerWidth <= 768 ? 85 : 165;
     }
-  });
-}
+
+    function render(offset = 0) {
+        cards.forEach((card, index) => {
+            let distance = index - active;
+
+            if (distance > cards.length / 2)
+                distance -= cards.length;
+
+            if (distance < -cards.length / 2)
+                distance += cards.length;
+
+            const position = distance + offset / spacing();
+            const visible = Math.abs(position) <= 2.6;
+            card.style.visibility = visible ? "visible" : "hidden";
+            card.tabIndex = visible ? 0 : -1;
+            card.setAttribute("aria-hidden", String(!visible));
+
+            card.style.setProperty(
+                "--offset", `${position * spacing()}px`
+            );
+
+            card.style.setProperty(
+                "--rotation", `${position * -22}deg`
+            );
+
+            card.style.setProperty(
+                "--scale", Math.max(.65, 1 - Math.abs(position) * .13)
+            );
+
+            card.style.setProperty(
+                "--opacity", Math.max(.4, 1 - Math.abs(position) * .18)
+            );
+
+            card.style.setProperty(
+                "--layer", Math.round(100 - Math.abs(position) * 10)
+            );
+        });
+    }
+
+    function select(index) {
+        active = (index + cards.length) % cards.length;
+
+        render();
+
+        title.textContent = cards[active].dataset.title;
+
+        cards.forEach((card, i) => {
+            const video = card.querySelector("video");
+
+            if (video) {
+                if (i === active && galleryVisible && !document.hidden && !reduced) {
+                    video.play().catch(() => {});
+                } else {
+                    video.pause();
+                }
+            }
+        });
+    }
+
+    gallery.addEventListener("pointerdown", e => {
+        if (e.button !== 0 || !e.isPrimary) return;
+
+        startX = e.clientX;
+        startY = e.clientY;
+        dragX = 0;
+        moved = false;
+        dragging = true;
+        pointerId = e.pointerId;
+    });
+
+    gallery.addEventListener("pointermove", e => {
+        if (!dragging || e.pointerId !== pointerId) return;
+
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+
+        if (!moved) {
+            if (Math.abs(dx) < 8 ||
+                Math.abs(dx) < Math.abs(dy)) return;
+
+            moved = true;
+            gallery.setPointerCapture(e.pointerId);
+            gallery.classList.add("is-dragging");
+        }
+
+        dragX = Math.max(
+            -spacing(),
+            Math.min(spacing(), dx * .85)
+        );
+
+        render(dragX);
+    });
+
+    function finish(e, cancelled = false) {
+        if (!dragging || e.pointerId !== pointerId) return;
+
+        dragging = false;
+        gallery.classList.remove("is-dragging");
+
+        if (gallery.hasPointerCapture(e.pointerId)) {
+            gallery.releasePointerCapture(e.pointerId);
+        }
+
+        if (!cancelled && moved && dragX < -40) {
+            select(active + 1);
+        } else if (!cancelled && moved && dragX > 40) {
+            select(active - 1);
+        } else {
+            render();
+        }
+
+        dragX = 0;
+    }
+
+    window.addEventListener("pointerup", e => finish(e));
+    window.addEventListener("pointercancel", e => finish(e, true));
+
+    cards.forEach((card, index) => {
+        card.addEventListener("click", e => {
+            if (moved && e.detail !== 0) return;
+            select(index);
+        });
+    });
+
+    document.getElementById("coverflowPrev")
+        .addEventListener("click", () => select(active - 1));
+
+    document.getElementById("coverflowNext")
+        .addEventListener("click", () => select(active + 1));
+
+    gallery.addEventListener("dragstart", e => e.preventDefault());
+
+    window.addEventListener("resize", () => render());
+    gallery.addEventListener("keydown", e => {
+        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+            e.preventDefault();
+            select(active + (e.key === "ArrowRight" ? 1 : -1));
+            cards[active].focus({preventScroll:true});
+        }
+    });
+    if ("IntersectionObserver" in window) {
+        new IntersectionObserver(entries => {
+            galleryVisible = entries[0].isIntersecting;
+            select(active);
+        }, {threshold: .15}).observe(gallery);
+    } else { galleryVisible = true; }
+    document.addEventListener("visibilitychange", () => select(active));
+    select(active);
+})();
+// RUMMANA — Mouse Navigation
+
+(() => {
+    const gallery = document.getElementById("creativeCoverflow");
+
+    if (!gallery) return;
+
+    let lastX = null;
+    let movement = 0;
+
+    gallery.addEventListener("pointermove", (e) => {
+        if (e.pointerType !== "mouse" || e.buttons !== 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        if (lastX === null) {
+            lastX = e.clientX;
+            return;
+        }
+
+        movement += e.clientX - lastX;
+        lastX = e.clientX;
+
+        if (movement > 100) {
+            document.getElementById("coverflowPrev").click();
+            movement = 0;
+        } else if (movement < -100) {
+            document.getElementById("coverflowNext").click();
+            movement = 0;
+        }
+    });
+
+    gallery.addEventListener("pointerleave", () => {
+        lastX = null;
+        movement = 0;
+    });
+})();
+// RUMMANA — Interactive Brands
+
+(() => {
+    const slider = document.getElementById("workSlider");
+    if (!slider) return;
+
+    const cards = [...slider.querySelectorAll(".work-card")];
+
+    function select(index) {
+        cards.forEach((card, i) => {
+            card.classList.toggle("is-active", i === index);
+        });
+    }
+
+    cards.forEach((card, index) => {
+        card.addEventListener("mouseenter", () => select(index));
+        card.addEventListener("click", () => select(index));
+    });
+
+    let startX = 0;
+
+    slider.addEventListener("touchstart", e => {
+        startX = e.touches[0].clientX;
+    }, { passive: true });
+
+    slider.addEventListener("touchend", e => {
+        const distance = e.changedTouches[0].clientX - startX;
+
+        if (distance < -30) select(1);
+        if (distance > 30) select(0);
+    }, { passive: true });
+
+    select(0);
+})();
+
+// Initialize translations after project data and interactions.
+renderLanguage();
+document.querySelectorAll(".ai-gallery-tab").forEach(tab => tab.setAttribute("aria-pressed", String(tab.classList.contains("active"))));
