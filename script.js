@@ -388,6 +388,14 @@ const studioProjects = {
         ar: "من صورة دونات عادية إلى مشهد إعلاني جريء."
     },
 
+    note: {
+        before: "assets/note-before.webp",
+        after: "assets/note-after.webp",
+        name: "NOTE TUFFI",
+        en: "One scent. Two worlds. A handheld bottle reimagined in sculpted light and shadow.",
+        ar: "عطر واحد، عالمان. من لقطة للعبوة في اليد إلى مشهد إعلاني يرسمه الضوء والظل."
+    },
+
     alnadia: {
         before: "assets/alnadia-before.jpg",
         after: "assets/alnadia-after.jpg",
