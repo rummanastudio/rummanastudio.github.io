@@ -3190,3 +3190,20 @@ body.ar #mainNav a { letter-spacing:0; }
     #studioCompare .compare-handle { width:38px; height:38px; flex-basis:38px; }
 }
 @media (prefers-reduced-motion:reduce) { #workSlider .work-card, .hero .round-link { transition:none; transform:none !important; } }
+#sandy {
+  width: 100%;
+  background: #F7F5F0;
+}
+
+.sandy-experience {
+  display: block;
+  width: 100%;
+  height: 820px;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .sandy-experience {
+    height: 86svh;
+  }
+}
